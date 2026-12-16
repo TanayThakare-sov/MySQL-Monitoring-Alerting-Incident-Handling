@@ -1,0 +1,6 @@
+.env
+*.log
+exporter/.my.cnf
+.DS_Store
+.vscode/
+.idea/
