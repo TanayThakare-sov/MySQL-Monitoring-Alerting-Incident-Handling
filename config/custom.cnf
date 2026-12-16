@@ -1,0 +1,10 @@
+[mysqld]
+# --- Security ---
+local_infile = 0                 # block LOAD DATA LOCAL INFILE
+skip_symbolic_links = 1
+# --- Logging ---
+log_error_verbosity = 2
+slow_query_log = 1
+long_query_time = 2
+# --- Limits ---
+max_connections = 100
